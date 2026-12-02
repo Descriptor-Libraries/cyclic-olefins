@@ -4,6 +4,7 @@
         "tagline": "",
         "title": "Cyclic Olefins Descriptor Library",
         "prefix": "",
-        "default_display": "pca"
+        "default_display": "pca",
+        "features": ["reactivity_ratio"]
     }
 ]
