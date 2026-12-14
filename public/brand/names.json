@@ -6,6 +6,6 @@
         "prefix": "",
         "default_display": "pca",
         "features": ["reactivity_ratio"],
-        "reactivity_note": "Herein includes the complete computational dataset generated for the 869-monomer library using DFT calculations and the Sigman group workflow, including molecular structures and SMILES identifiers, atom mappings, conformers, calculated molecular properties, and derived descriptors. Users can select any two monomers from the library and obtain predictions for both directional reactivity ratios using the pre-calculated descriptors. The model predictions are intended to guide monomer pair selection for experiments conducted with G3 in CDCl3 at room temperature. We note that the availability of a prediction does not establish its accuracy for an experimentally untested pair."
+        "reactivity_note": "This library includes the complete computational dataset generated for the 869-monomer library using DFT calculations and the Sigman group workflow, including molecular structures and SMILES identifiers, atom mappings, conformers, calculated molecular properties, and derived descriptors. Users can select any two monomers from the library and obtain predictions for both directional reactivity ratios using the pre-calculated descriptors. The model predictions are intended to guide monomer pair selection for experiments conducted with G3 in CDCl3 at room temperature. We note that the availability of a prediction does not establish its accuracy for an experimentally untested pair."
     }
 ]
